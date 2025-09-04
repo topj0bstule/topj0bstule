@@ -1,16 +1,18 @@
-<h1 align="center">Hi, I'm a Junior Developer.</h1>
-
-### 🛠️ Skills:
-- C++
-- C#
-- Godot Engine
-- Git & GitHub
+Hi, I'm a Junior Developer.
 
 ---
 
-### 📫 Связь:
-- Tgr: @krli_isv
-- Email: topj0bstule@gmail.com
+### 🛠️ Skills:
+- C++;
+- C#;
+- Godot Engine;
+- Git & GitHub;
+
+---
+
+### 📫 Contacts:
+- tg: @krli_isv
+- email: topj0bstule@gmail.com
 
 
 <!--
