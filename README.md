@@ -1,4 +1,17 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm a Junior Developer.</h1>
+
+### 🛠️ Skills:
+- C++
+- C#
+- Godot Engine
+- Git & GitHub
+
+---
+
+### 📫 Связь:
+- Tgr: @krli_isv
+- Email: topj0bstule@gmail.com
+
 
 <!--
 **topj0bstule/topj0bstule** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
